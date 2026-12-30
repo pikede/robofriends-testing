@@ -16,9 +16,15 @@ jobs:
     steps:
       - checkout
       - run: echo "Double trouble"
+  john:
+    executor: docker-executor
+    steps:
+      - checkout
+      - run: echo "Third job."
 
 workflows:
   bob_sally:
     jobs:
       - bob
       - sally
+      - john
