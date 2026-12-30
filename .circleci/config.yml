@@ -20,7 +20,7 @@ jobs:
     executor: docker-executor
     steps:
       - checkout
-      - run: echo "Third job"
+      - run: echo "Third job."
 
 workflows:
   bob_sally:
